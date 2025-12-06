@@ -15,10 +15,12 @@ let playerGold = 20;
 let currentLocation = "village";
 let gameRunning = true;
 
+console.log("=================================");
+console.log("       The Dragon's Quest        ");
+console.log("=================================");
+console.log("\nYour quest: Defeat the dragon in the mountains!");
 
-
-// // Display the game title
-console.log("Welcome to the Adventure Game");
-
-// Add a welcome message
-console.log("Prepare yourself for an epic journey!");
+// Get player's name
+playerName = readline.question("\nWhat is your name, brave adventurer? ");
+console.log("\nWelcome, " + playerName + "!");
+console.log("You start with " + playerGold + " gold.");
